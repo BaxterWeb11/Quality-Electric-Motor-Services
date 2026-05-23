@@ -1,0 +1,312 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Contact Us | Quality Electric Motor Service — Louisville, KY</title>
+  <meta name="description" content="Contact Quality Electric Motor Service in Louisville, KY. Call, email, or fill out our contact form for fast electric motor and pump repair service.">
+  <link rel="stylesheet" href="style.css">
+  <style>
+    .success-msg {
+      display: none;
+      background: rgba(46,204,113,0.12);
+      border: 1px solid rgba(46,204,113,0.4);
+      border-radius: var(--radius);
+      padding: 16px 20px;
+      color: #2ecc71;
+      font-size: 0.95rem;
+      margin-bottom: 20px;
+    }
+    .success-msg.show { display: block; }
+    .emergency-card {
+      background: linear-gradient(135deg, rgba(26,108,255,0.12), rgba(26,108,255,0.04));
+      border: 1px solid rgba(26,108,255,0.3);
+      border-radius: 8px;
+      padding: 32px 28px;
+      text-align: center;
+      margin-top: 24px;
+    }
+    .emergency-card h3 {
+      font-size: 1.3rem;
+      text-transform: uppercase;
+      margin-bottom: 10px;
+    }
+    .emergency-card p {
+      font-size: 0.9rem;
+      color: var(--steel-light);
+      margin-bottom: 20px;
+    }
+    .hours-section {
+      margin-top: 24px;
+      padding-top: 20px;
+      border-top: 1px solid rgba(255,255,255,0.08);
+    }
+    .hours-section h4 {
+      font-family: var(--font-head);
+      font-size: 0.78rem;
+      letter-spacing: 0.15em;
+      text-transform: uppercase;
+      color: var(--steel);
+      margin-bottom: 14px;
+    }
+  </style>
+</head>
+<body>
+
+<nav class="nav" id="nav">
+  <div class="container">
+    <div class="nav-inner">
+      <a href="index.html" class="nav-logo">
+        <span class="logo-top">Quality Electric</span>
+        <span class="logo-sub">Motor Service</span>
+      </a>
+      <ul class="nav-links">
+        <li><a href="index.html">Home</a></li>
+        <li><a href="about.html">About</a></li>
+        <li><a href="services.html">Services</a></li>
+        <li><a href="contact.html" class="active">Contact</a></li>
+        <li><a href="tel:+15025551234" class="btn btn-primary nav-cta">📞 Call Now</a></li>
+      </ul>
+      <div class="hamburger" id="hamburger" onclick="toggleMenu()">
+        <span></span><span></span><span></span>
+      </div>
+    </div>
+  </div>
+</nav>
+
+<div class="mobile-menu" id="mobileMenu">
+  <a href="index.html">Home</a>
+  <a href="about.html">About</a>
+  <a href="services.html">Services</a>
+  <a href="contact.html">Contact</a>
+  <a href="tel:+15025551234" style="color:var(--blue-accent)">📞 (502) 555-1234</a>
+</div>
+
+<a href="tel:+15025551234" class="sticky-call">📞 Call Now</a>
+
+<!-- ── Page Hero ───────────────────────────────────────────── -->
+<section class="page-hero">
+  <div class="container">
+    <div class="breadcrumb"><a href="index.html">Home</a> <span>›</span> Contact</div>
+    <div class="tag">Get In Touch</div>
+    <h1>Request Service or<br>Ask Us a Question</h1>
+    <p>We're here to help. Fill out the form below, give us a call, or stop by. We'll get back to you quickly.</p>
+  </div>
+</section>
+
+<!-- ── Contact Form + Info ────────────────────────────────── -->
+<section class="section-pad" style="background:var(--navy-mid)">
+  <div class="container">
+    <div class="contact-grid">
+
+      <!-- Form -->
+      <div class="fade-up">
+        <h2 style="font-size:1.8rem;text-transform:uppercase;margin-bottom:8px;">Send Us a Message</h2>
+        <p style="color:var(--steel);margin-bottom:32px;font-size:0.95rem;">We'll respond within one business day. For urgent repairs, please call us directly.</p>
+
+        <div class="success-msg" id="successMsg">
+          ✅ Thank you! We received your message and will be in touch shortly.
+        </div>
+
+        <form id="contactForm" onsubmit="handleSubmit(event)">
+          <div class="form-row">
+            <div class="form-group">
+              <label for="name">Full Name *</label>
+              <input type="text" id="name" name="name" placeholder="John Smith" required>
+            </div>
+            <div class="form-group">
+              <label for="phone">Phone Number *</label>
+              <input type="tel" id="phone" name="phone" placeholder="(502) 555-0000" required>
+            </div>
+          </div>
+          <div class="form-group">
+            <label for="email">Email Address</label>
+            <input type="email" id="email" name="email" placeholder="you@example.com">
+          </div>
+          <div class="form-group">
+            <label for="service">Service Needed</label>
+            <select id="service" name="service">
+              <option value="">— Select a service —</option>
+              <option>Electric Motor Repair</option>
+              <option>Pump Rebuild</option>
+              <option>Pool / Hot Tub Pump Repair</option>
+              <option>Motor Rewinding</option>
+              <option>Industrial Motor Service</option>
+              <option>Emergency Repair</option>
+              <option>Preventative Maintenance</option>
+              <option>Other / Not Sure</option>
+            </select>
+          </div>
+          <div class="form-group">
+            <label for="message">Tell Us About the Problem *</label>
+            <textarea id="message" name="message" placeholder="Describe the motor or pump issue, symptoms, or any other details that will help us prepare..." required></textarea>
+          </div>
+          <button type="submit" class="btn btn-primary" style="width:100%;justify-content:center;font-size:1rem;padding:16px;">
+            Submit Request →
+          </button>
+          <p style="font-size:0.8rem;color:var(--steel);margin-top:12px;text-align:center;">
+            Or call us directly: <a href="tel:+15025551234" style="color:var(--blue-accent)">(502) 555-1234</a>
+          </p>
+        </form>
+      </div>
+
+      <!-- Sidebar info -->
+      <div class="fade-up delay-2">
+        <div class="contact-info-card">
+          <h3>Contact Information</h3>
+
+          <div class="info-item">
+            <div class="info-icon">📞</div>
+            <div>
+              <h4>Phone</h4>
+              <a href="tel:+15025551234"><p>(502) 555-1234</p></a>
+            </div>
+          </div>
+
+          <div class="info-item">
+            <div class="info-icon">✉️</div>
+            <div>
+              <h4>Email</h4>
+              <a href="mailto:info@qualityelectricmotor.com"><p>info@qualityelectricmotor.com</p></a>
+            </div>
+          </div>
+
+          <div class="info-item">
+            <div class="info-icon">📍</div>
+            <div>
+              <h4>Address</h4>
+              <p>123 Industrial Blvd<br>Louisville, KY 40201</p>
+            </div>
+          </div>
+
+          <div class="hours-section">
+            <h4>Business Hours</h4>
+            <div class="hour-row"><span class="day">Monday</span><span class="time">8:00 AM – 5:00 PM</span></div>
+            <div class="hour-row"><span class="day">Tuesday</span><span class="time">8:00 AM – 5:00 PM</span></div>
+            <div class="hour-row"><span class="day">Wednesday</span><span class="time">8:00 AM – 5:00 PM</span></div>
+            <div class="hour-row"><span class="day">Thursday</span><span class="time">8:00 AM – 5:00 PM</span></div>
+            <div class="hour-row"><span class="day">Friday</span><span class="time">8:00 AM – 5:00 PM</span></div>
+            <div class="hour-row"><span class="day">Saturday</span><span class="time">Closed</span></div>
+            <div class="hour-row"><span class="day">Sunday</span><span class="time">Closed</span></div>
+          </div>
+
+          <!-- Google Maps embed placeholder -->
+          <iframe
+            class="map-embed"
+            src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d99521.21280065268!2d-85.80808299999998!3d38.2526647!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x886972692dc8bfef%3A0xd1db63ebbb35e25d!2sLouisville%2C%20KY!5e0!3m2!1sen!2sus!4v1700000000000!5m2!1sen!2sus"
+            allowfullscreen=""
+            loading="lazy"
+            referrerpolicy="no-referrer-when-downgrade"
+            title="Quality Electric Motor Service Location">
+          </iframe>
+        </div>
+
+        <!-- Emergency CTA -->
+        <div class="emergency-card">
+          <h3>🚨 Have an Emergency Repair?</h3>
+          <p>Don't wait — call us now. We'll do our best to prioritize urgent jobs.</p>
+          <a href="tel:+15025551234" class="btn btn-primary" style="width:100%;justify-content:center;">
+            📞 Call Now
+          </a>
+        </div>
+      </div>
+
+    </div>
+  </div>
+</section>
+
+<!-- ── Trust Reminder ─────────────────────────────────────── -->
+<section class="trust-bar">
+  <div class="container">
+    <div class="trust-grid">
+      <div class="trust-item">
+        <div class="trust-icon">⚡</div>
+        <h4>24–48 Hr Turnaround</h4>
+        <p>Most repairs done within two business days.</p>
+      </div>
+      <div class="trust-item">
+        <div class="trust-icon">💰</div>
+        <h4>Free Estimate</h4>
+        <p>Know the cost before any work begins.</p>
+      </div>
+      <div class="trust-item">
+        <div class="trust-icon">🏆</div>
+        <h4>30+ Years Experience</h4>
+        <p>Louisville's most trusted motor repair shop.</p>
+      </div>
+      <div class="trust-item">
+        <div class="trust-icon">⭐</div>
+        <h4>4.9 Star Rating</h4>
+        <p>Hundreds of five-star Google reviews.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ── Footer ─────────────────────────────────────────────── -->
+<footer class="footer">
+  <div class="container">
+    <div class="footer-grid">
+      <div class="footer-brand">
+        <div class="footer-logo-top">Quality Electric</div>
+        <div class="footer-logo-sub">Motor Service</div>
+        <p>Louisville's trusted source for professional electric motor and pump repair.</p>
+        <a href="tel:+15025551234" class="btn btn-primary" style="font-size:0.85rem;padding:10px 20px;">📞 (502) 555-1234</a>
+      </div>
+      <div>
+        <h4>Quick Links</h4>
+        <ul class="footer-links">
+          <li><a href="index.html">Home</a></li>
+          <li><a href="about.html">About Us</a></li>
+          <li><a href="services.html">Services</a></li>
+          <li><a href="contact.html">Contact</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>Services</h4>
+        <ul class="footer-links">
+          <li><a href="services.html">Electric Motor Repair</a></li>
+          <li><a href="services.html">Pump Rebuilds</a></li>
+          <li><a href="services.html">Pool Pump Repair</a></li>
+          <li><a href="services.html">Motor Rewinding</a></li>
+          <li><a href="services.html">Industrial Service</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>Contact</h4>
+        <div class="footer-contact-item">📞 <div><strong>(502) 555-1234</strong></div></div>
+        <div class="footer-contact-item">✉️ <div><strong>info@qualityelectricmotor.com</strong></div></div>
+        <div class="footer-contact-item">📍 <div><strong>Louisville, KY</strong></div></div>
+        <div class="footer-contact-item">🕐 <div><strong>Mon–Fri: 8am–5pm</strong></div></div>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <p>© 2025 Quality Electric Motor Service. All rights reserved.</p>
+      <p>Louisville, KY · Electric Motor &amp; Pump Repair</p>
+    </div>
+  </div>
+</footer>
+
+<script>
+  const nav = document.getElementById('nav');
+  window.addEventListener('scroll', () => { nav.classList.toggle('scrolled', window.scrollY > 40); });
+  function toggleMenu() {
+    document.getElementById('hamburger').classList.toggle('open');
+    document.getElementById('mobileMenu').classList.toggle('open');
+  }
+  const observer = new IntersectionObserver((entries) => {
+    entries.forEach(e => { if (e.isIntersecting) e.target.classList.add('visible'); });
+  }, { threshold: 0.12 });
+  document.querySelectorAll('.fade-up').forEach(el => observer.observe(el));
+
+  function handleSubmit(e) {
+    e.preventDefault();
+    const form = document.getElementById('contactForm');
+    const msg = document.getElementById('successMsg');
+    msg.classList.add('show');
+    form.reset();
+    msg.scrollIntoView({ behavior: 'smooth', block: 'nearest' });
+  }
+</script>
+</body>
+</html>
